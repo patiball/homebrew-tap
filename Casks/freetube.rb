@@ -1,9 +1,9 @@
 cask "freetube" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.26.0"
-  sha256 arm:   "16b49e40297e35806aec173d2f2a9f2bf85e1e377207d40ac365c59e7a73a8b2",
-         intel: "2e9343898c6a33acf7e48f81c24d97c7fe45cb7c942ab6e27c509118a03b18cb"
+  version "0.26.1"
+  sha256 arm:   "cc05eed309ea50005f69e8c082cabe75b94732f434477b77362e20393df0692b",
+         intel: "2950663415b697bceef2e0feff2f92e8502b234cddd00ca2baea789de99e2670"
 
   url "https://github.com/FreeTubeApp/FreeTube/releases/download/v#{version}-beta/freetube-#{version}-beta-mac-#{arch}.dmg"
   name "FreeTube"
